@@ -1,30 +1,32 @@
 # Hi 👋 My name is Vladyslav Beha
-### "Python Developer, Cloud & Infrastructure Enthusiast"
+### "Python Backend & AI Engineer | Cloud & Infrastructure"
 
 ## 👨‍💻 About Me
 
-Hi! I'm **Vladyslav** — a Software Engineer and Python Backend Developer from Ukraine. I specialize in building reliable server architectures, designing robust APIs, and configuring cloud infrastructure.
+Hi! I'm **Vladyslav** — a Software Engineer from Ukraine building backend services, RAG/LLM pipelines, and cloud infrastructure.
 
-With a background in Computer Engineering, I am passionate about optimizing both code performance and deployment workflows.
+With a background in Computer Engineering, I focus on reliability, deterministic validation, and clean deployment workflows.
 
 **Core Focus & Interests:**
 
-- 🐍 **Backend Development:** Building fast, scalable applications using **Python** (FastAPI, Django, Flask). I actively leverage asynchronous programming (`asyncio`) and work extensively with databases, task queues, and caching (PostgreSQL, Redis, SQLAlchemy, Celery).
+- 🤖 **AI & Backend Systems:** Building APIs and LLM-powered workflows with **Python** (FastAPI, Django, Flask), `asyncio`, **pgvector**, structured outputs, and **MCP** servers. Recent open-source work includes **RoleFit AI** — a local CV tailoring tool on Ollama with deterministic fact verification.
 
-- 🛠️ **Modern Tooling:** I strongly value clean code and developer productivity, relying on modern ecosystem tools like **uv**, **ruff**, **ty**, and **pre-commit hooks**.
+- 🗄️ **Data & Async Stack:** Working with PostgreSQL, MySQL, Redis, SQLAlchemy, and Celery for transactional workloads, caching, and background queues.
 
-- ☁️ **DevOps & Infrastructure:** Hands-on experience with cloud platforms and virtualization. I work with **OpenStack** and multi-cloud environments (**AWS**, **Azure**, **GCP**). I containerize applications using **Docker / Docker Swarm** and manage Infrastructure as Code (IaC) with **Terraform** and **Pulumi**.
+- 🛠️ **Modern Tooling:** Prioritizing fast feedback loops and strict code quality with **uv**, **ruff**, **ty**, **pre-commit**, and `pytest`.
 
-- 🐧 **Linux & System Administration:** My primary daily driver is **Ubuntu Linux**. I have practical experience configuring virtualization (KVM, libvirt) and resolving system-level operations.
+- ☁️ **Cloud & Infrastructure:** Hands-on experience with **OpenStack** and multi-cloud setups (**AWS**, **Azure**, **GCP**), **Docker / Docker Swarm**, and IaC via **Terraform** and **Pulumi**.
 
-- 🎓 **Education & Mentorship:** I have a background in designing educational programs and teaching technical courses (Python, programming fundamentals, and UI design) for younger students.
+- 🐧 **Linux & Systems:** Daily driver on **Ubuntu Linux**, with practical experience in virtualization (KVM, libvirt) and system-level troubleshooting.
+
+- 🎓 **Teaching & Mentorship:** Experience designing curricula and teaching Python, Git, and UI fundamentals to younger students.
 
 **📫 Let's Connect:**
 
-I'm always open to discussing interesting projects, architectural solutions, new development tools, or just chatting about tech and PC hardware.
+Open to discussing backend architecture, RAG/verification patterns, developer tooling, or PC hardware.
 
-- ✉️ You can contact me at [begavlad068@gmail.com](mailto:begavlad068@gmail.com)
-- 🧠 I'm currently learning **LangChain**
+- ✉️ [begavlad068@gmail.com](mailto:begavlad068@gmail.com)
+- 🧠 Currently building & refining: **MCP integrations, local LLM evaluation, and RAG pipelines**
 
 ---
 
